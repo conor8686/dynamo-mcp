@@ -53,3 +53,7 @@ token - treat it like your own session. `run_python` can modify the open drawing
 ## Status
 
 Compiles against Dynamo 4.0.0.3277. Not yet exercised against a live Dynamo session; see the commit history.
+
+## License
+
+MIT - see [LICENSE](LICENSE).
