@@ -1,0 +1,19 @@
+{
+  "license": "MIT",
+  "file_hash": null,
+  "name": "DynamoMcpBridge",
+  "version": "0.1.0",
+  "description": "View extension that exposes the open Dynamo session to an MCP server over a loopback-only, token-protected JSON-RPC endpoint.",
+  "group": "",
+  "keywords": ["mcp", "bridge", "ai"],
+  "dependencies": [],
+  "host_dependencies": [],
+  "contents": "",
+  "engine_version": "4.0.0",
+  "engine": "dynamo",
+  "engine_metadata": "",
+  "site_url": "",
+  "repository_url": "",
+  "contains_binaries": true,
+  "node_libraries": []
+}

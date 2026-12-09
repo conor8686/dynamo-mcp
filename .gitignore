@@ -1,0 +1,5 @@
+bridge/bin/
+bridge/obj/
+__pycache__/
+.venv/
+*.pyc

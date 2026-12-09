@@ -1,0 +1,4 @@
+<ViewExtensionDefinition>
+  <AssemblyPath>..\bin\DynamoMcpBridge.dll</AssemblyPath>
+  <TypeName>DynamoMcpBridge.BridgeViewExtension</TypeName>
+</ViewExtensionDefinition>

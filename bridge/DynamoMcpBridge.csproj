@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>DynamoMcpBridge</AssemblyName>
+    <RootNamespace>DynamoMcpBridge</RootNamespace>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <!-- Dynamo for Advance Steel 2027 (Dynamo 4.0, .NET 10). Override with -p:DynamoDir=... -->
+    <DynamoDir Condition="'$(DynamoDir)' == ''">C:\Program Files\Autodesk\Dynamo\Dynamo Advance Steel\2027\Core</DynamoDir>
+  </PropertyGroup>
+
+  <!-- Compile against Dynamo's own assemblies; never copy them (Dynamo already has them loaded). -->
+  <ItemGroup>
+    <Reference Include="DynamoCore"><HintPath>$(DynamoDir)\DynamoCore.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="DynamoCoreWpf"><HintPath>$(DynamoDir)\DynamoCoreWpf.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="DynamoServices"><HintPath>$(DynamoDir)\DynamoServices.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="ProtoCore"><HintPath>$(DynamoDir)\ProtoCore.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="DynamoUtilities"><HintPath>$(DynamoDir)\DynamoUtilities.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="DynamoShapeManager"><HintPath>$(DynamoDir)\DynamoShapeManager.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+
+</Project>
